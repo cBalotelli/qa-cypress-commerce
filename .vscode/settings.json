@@ -1,0 +1,21 @@
+{
+  "cucumberautocomplete.steps": [
+    "cypress/step_definitions/**/*.js"
+  ],
+
+  "cucumberautocomplete.syncfeatures": "${workspaceFolder}/cypress/e2e/features/**/*.feature",
+  "cucumberautocomplete.strictGherkinCompletion": true,
+  "cucumberautocomplete.smartSnippets": true,
+  "cucumberautocomplete.stepsInvariants": true,
+  "cucumberautocomplete.onTypeFormat": true,
+  "cucumberautocomplete.customParameters": [
+    {
+      "parameter": "{int}",
+      "value": "[0-9]+"
+    },
+    {
+      "parameter": "{string}",
+      "value": "\".*\""
+    }
+  ]
+}
